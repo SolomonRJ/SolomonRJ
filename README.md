@@ -1,10 +1,6 @@
 # 👋 Hi, I’m Solomon Raja J
 ### 🚀 Full-Stack Developer | GenAI & LLM-Driven Web Applications
 
-![Profile Views](https://komarev.com/ghpvc/?username=SolomonRJ&color=0e75b6&style=for-the-badge)
-![GitHub Followers](https://img.shields.io/github/followers/SolomonRJ?style=for-the-badge)
-![GitHub Stars](https://img.shields.io/github/stars/SolomonRJ?style=for-the-badge)
-
 > I build **scalable web applications** and **AI-powered systems** using modern frontend frameworks, robust backends, and LLMs.  
 > Focused on performance, clean architecture, and real-world impact.
 
